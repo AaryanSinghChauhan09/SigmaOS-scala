@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-scala"
+version = "0.1.0"
+category = "data-science"
+description = "Scala toolchain and build integration for SigmaOS"
