@@ -1,6 +1,6 @@
 ---
 name: sigmaos-scala-maintenance
-description: Maintain SigmaOS-scala (system): Scala toolchain and build integration for SigmaOS
+description: "Maintain SigmaOS-scala (system): Scala toolchain and build integration for SigmaOS"
 ---
 
 # SigmaOS-scala Maintenance & Parity Skill
