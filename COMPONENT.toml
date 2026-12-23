@@ -3,6 +3,7 @@ name = "SigmaOS-scala"
 version = "0.1.0"
 category = "data-science"
 description = "Scala toolchain and build integration for SigmaOS"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
